@@ -1,0 +1,56 @@
+{
+    "C_major": {
+        "I": "C",
+        "II": "Dm",
+        "III": "Em",
+        "IV": "F",
+        "V": "G",
+        "VI": "Am",
+        "VII": "Bdim"
+    },
+    "A_minor": {
+        "I": "Am",
+        "II": "Bdim",
+        "III": "C",
+        "IV": "Dm",
+        "V": "Em",
+        "VI": "F",
+        "VII": "G"
+    },
+    "G_major": {
+        "I": "G",
+        "II": "Am",
+        "III": "Bm",
+        "IV": "C",
+        "V": "D",
+        "VI": "Em",
+        "VII": "F#dim"
+    },
+    "E_minor": {
+        "I": "Em",
+        "II": "F#dim",
+        "III": "G",
+        "IV": "Am",
+        "V": "Bm",
+        "VI": "C",
+        "VII": "D"
+    },
+    "C_major_jazz": {
+        "I": "Cmaj7",
+        "II": "Dm7",
+        "III": "Em7",
+        "IV": "Fmaj7",
+        "V": "G7",
+        "VI": "Am7",
+        "VII": "Bø"
+    },
+    "A_minor_jazz": {
+        "I": "Am7",
+        "II": "Bø",
+        "III": "Cmaj7",
+        "IV": "Dm7",
+        "V": "E7",
+        "VI": "Fmaj7",
+        "VII": "G7"
+    }
+}
